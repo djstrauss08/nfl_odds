@@ -1,0 +1,36 @@
+{
+  "api": {
+    "base_url": "https://api.the-odds-api.com/v4",
+    "sport": "americanfootball_nfl",
+    "regions": "us",
+    "markets": "h2h,spreads,totals",
+    "odds_format": "american",
+    "date_format": "iso"
+  },
+  "output": {
+    "filename": "nfl_odds.json",
+    "minified_filename": "nfl_odds.min.json",
+    "create_minified": true
+  },
+  "spaces": {
+    "enabled": false,
+    "bucket_name": "your-bucket-name",
+    "region": "nyc3",
+    "endpoint_url": "https://nyc3.digitaloceanspaces.com",
+    "cache_control": "max-age=300"
+  },
+  "sportsbooks": {
+    "normalize_names": {
+      "draftkings": "DraftKings",
+      "fanduel": "FanDuel",
+      "betmgm": "BetMGM",
+      "caesars": "Caesars",
+      "pointsbet": "PointsBet",
+      "bet365": "Bet365",
+      "wynnbet": "WynnBET",
+      "barstool": "Barstool",
+      "unibet": "Unibet",
+      "betrivers": "BetRivers"
+    }
+  }
+}
